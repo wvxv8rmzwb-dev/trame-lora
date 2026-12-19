@@ -1,0 +1,1 @@
+{"model":"qwen2.5-0.5b","epochs":1,"rank":4,"learning_rate":0.0002,"max_tokens":256,"seed":42}

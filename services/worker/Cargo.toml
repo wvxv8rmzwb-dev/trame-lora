@@ -1,0 +1,14 @@
+[package]
+name = "trame-worker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde_json.workspace = true
+trame-core.workspace = true
+trame-training.workspace = true
+trame-inference.workspace = true
+trame-evaluation.workspace = true
+fs2 = "0.4"

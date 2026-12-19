@@ -1,0 +1,10 @@
+[package]
+name = "trame-web"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+maud = "0.27"
+trame-core.workspace = true
+serde_json.workspace = true

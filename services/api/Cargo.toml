@@ -1,0 +1,28 @@
+[package]
+name = "trame-api"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "trame"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+trame-core.workspace = true
+trame-training.workspace = true
+trame-inference.workspace = true
+trame-worker = { path = "../worker" }
+trame-web = { path = "../../apps/web" }
+axum = { version = "0.8", features = ["multipart"] }
+tokio = { version = "1", features = ["full"] }
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"
+tempfile = "3"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "multipart"] }

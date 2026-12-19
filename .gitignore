@@ -1,0 +1,12 @@
+/target/
+/var/
+/.tools/
+*.db
+*.db-shm
+*.db-wal
+.env
+!/.env.example
+# Documents de réflexion locaux antérieurs au produit, conservés hors publication.
+/docs/*
+!/docs/ARCHITECTURE.md
+!/docs/MODELES.md

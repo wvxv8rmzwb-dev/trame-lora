@@ -1,0 +1,23 @@
+[workspace]
+members = ["packages/core", "ml/training", "ml/inference", "ml/evaluation", "services/worker", "services/api", "apps/web"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+uuid = { version = "1.11", features = ["v4", "serde"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+trame-core = { path = "packages/core" }
+trame-training = { path = "ml/training" }
+trame-inference = { path = "ml/inference" }
+trame-evaluation = { path = "ml/evaluation" }
+
+[profile.release]
+lto = "thin"

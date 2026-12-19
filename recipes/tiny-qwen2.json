@@ -1,0 +1,1 @@
+{"model":"tiny-qwen2","epochs":3,"rank":4,"learning_rate":0.001,"max_tokens":128,"seed":42}
